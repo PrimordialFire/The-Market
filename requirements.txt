@@ -1,0 +1,49 @@
+# Core trading dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+websocket-client>=1.6.0
+python-binance>=1.0.17
+alpaca-trade-api>=3.0.0
+ib-insync>=0.9.86
+
+# Backtesting and analysis
+backtrader>=1.9.78.123
+zipline-reloaded>=3.0.0
+ta-lib>=0.4.26
+yfinance>=0.2.18
+
+# Technical analysis
+TA-Lib>=0.4.26
+pandas-ta>=0.3.14b
+
+# Data visualization
+matplotlib>=3.7.0
+plotly>=5.15.0
+mplfinance>=0.12.9b7
+
+# Web framework for dashboard
+fastapi>=0.100.0
+uvicorn>=0.23.0
+jinja2>=3.1.2
+aiofiles>=23.0.0
+
+# Configuration and utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+schedule>=1.2.0
+redis>=4.6.0
+
+# Development tools
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.11.0
+
+# Logging and monitoring
+structlog>=23.1.0
+prometheus-client>=0.17.0
